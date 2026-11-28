@@ -1,0 +1,16 @@
+producto_id,descripcion,familia,unidad,precio_tarifa_eur
+PR-TAB-25,Tablón pino 25 mm,Madera aserrada,m3,290
+PR-TAB-50,Tablón pino 50 mm,Madera aserrada,m3,305
+PR-VIG-EUC,Viga eucalipto estructural,Madera aserrada,m3,420
+PR-LIS-CAS,Listón castaño,Madera aserrada,m3,610
+PR-TAR-CAR,Tarima carballo,Madera aserrada,m3,980
+PR-ENC-PIN,Tabla encofrado pino,Madera aserrada,m3,230
+PL-EUR,Palé europeo EPAL,Palés,ud,11.5
+PL-AMR,Palé americano 1200x1000,Palés,ud,12.8
+PL-MED,Medio palé 800x600,Palés,ud,7.9
+PL-ESP,Palé a medida,Palés,ud,16.4
+PE-15,Pellet ENplus A1 saco 15 kg,Biomasa,ud,5.4
+PE-GRA,Pellet a granel,Biomasa,t,285
+BI-AST,Astilla forestal,Biomasa,t,75
+BI-SER,Serrín,Biomasa,t,48
+BI-COR,Corteza triturada,Biomasa,t,35

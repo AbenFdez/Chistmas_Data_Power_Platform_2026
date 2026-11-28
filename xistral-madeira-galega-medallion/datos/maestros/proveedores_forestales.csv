@@ -1,0 +1,46 @@
+proveedor_id,nombre,tipo,concello,provincia,certificacion
+PF001,Propietario 001 (Outeiro),Propietario particular,Lalín,Pontevedra,PEFC
+PF002,CMVMC de Souto,CMVMC,Forcarei,Pontevedra,FSC
+PF003,Propietario 003 (San Martiño),Propietario particular,Lalín,Pontevedra,PEFC
+PF004,Propietario 004 (Souto),Propietario particular,Lalín,Pontevedra,FSC
+PF005,Propietario 005 (Ferreiros),Propietario particular,O Carballiño,Ourense,PEFC
+PF006,CMVMC de Moreira,CMVMC,Lalín,Pontevedra,Ninguna
+PF007,CMVMC de Cereixo,CMVMC,Ponteareas,Pontevedra,Ninguna
+PF008,CMVMC de Seixo,CMVMC,Silleda,Pontevedra,FSC
+PF009,Rematantes Santa Baia S.L.,Rematante,Ortigueira,A Coruña,Ninguna
+PF010,Propietario 010 (San Martiño),Propietario particular,A Fonsagrada,Lugo,FSC+PEFC
+PF011,Rematantes Barreiro S.L.,Rematante,Monterroso,Lugo,FSC
+PF012,CMVMC de Laxe,CMVMC,As Pontes,A Coruña,Ninguna
+PF013,Rematantes Seixo S.L.,Rematante,Forcarei,Pontevedra,PEFC
+PF014,Propietario 014 (Moreira),Propietario particular,Monterroso,Lugo,PEFC
+PF015,CMVMC de San Martiño,CMVMC,Ortigueira,A Coruña,Ninguna
+PF016,CMVMC de Moreira,CMVMC,As Pontes,A Coruña,PEFC
+PF017,CMVMC de Fontao,CMVMC,As Pontes,A Coruña,Ninguna
+PF018,Cooperativa Forestal Santa Baia,Cooperativa forestal,As Pontes,A Coruña,Ninguna
+PF019,Propietario 019 (Cereixo),Propietario particular,Silleda,Pontevedra,Ninguna
+PF020,Propietario 020 (Cereixo),Propietario particular,Guitiriz,Lugo,Ninguna
+PF021,Propietario 021 (Brántega),Propietario particular,Maceda,Ourense,PEFC
+PF022,CMVMC de Barreiro,CMVMC,Ortigueira,A Coruña,PEFC
+PF023,Propietario 023 (Ferreiros),Propietario particular,Monterroso,Lugo,Ninguna
+PF024,CMVMC de San Martiño,CMVMC,Viana do Bolo,Ourense,Ninguna
+PF025,Rematantes Moreira S.L.,Rematante,Ponteareas,Pontevedra,Ninguna
+PF026,Propietario 026 (Seixo),Propietario particular,Silleda,Pontevedra,PEFC
+PF027,Rematantes Souto S.L.,Rematante,Ortigueira,A Coruña,Ninguna
+PF028,CMVMC de Souto,CMVMC,Forcarei,Pontevedra,Ninguna
+PF029,Cooperativa Forestal Covelo,Cooperativa forestal,Guitiriz,Lugo,PEFC
+PF030,CMVMC de Outeiro,CMVMC,Lalín,Pontevedra,Ninguna
+PF031,Cooperativa Forestal Laxe,Cooperativa forestal,Forcarei,Pontevedra,Ninguna
+PF032,Propietario 032 (Brántega),Propietario particular,Mazaricos,A Coruña,PEFC
+PF033,CMVMC de Cortegada,CMVMC,Lalín,Pontevedra,PEFC
+PF034,CMVMC de Laxe,CMVMC,Monterroso,Lugo,PEFC
+PF035,CMVMC de San Martiño,CMVMC,Silleda,Pontevedra,Ninguna
+PF036,Rematantes Brántega S.L.,Rematante,Ponteareas,Pontevedra,Ninguna
+PF037,Rematantes Outeiro S.L.,Rematante,Santa Comba,A Coruña,FSC+PEFC
+PF038,Propietario 038 (Souto),Propietario particular,Mazaricos,A Coruña,Ninguna
+PF039,Cooperativa Forestal Seixo,Cooperativa forestal,Vilalba,Lugo,Ninguna
+PF040,Propietario 040 (Penela),Propietario particular,Maceda,Ourense,PEFC
+PF041,CMVMC de Fontao,CMVMC,Silleda,Pontevedra,FSC
+PF042,Propietario 042 (Vilanova),Propietario particular,As Pontes,A Coruña,FSC
+PF043,Propietario 043 (San Martiño),Propietario particular,As Pontes,A Coruña,Ninguna
+PF044,Rematantes Penela S.L.,Rematante,Silleda,Pontevedra,PEFC
+PF045,Cooperativa Forestal Souto,Cooperativa forestal,Mazaricos,A Coruña,FSC

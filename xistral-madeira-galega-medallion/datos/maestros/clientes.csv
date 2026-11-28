@@ -1,0 +1,91 @@
+cliente_id,nombre,sector,localidad,pais
+CL0001,Cliente 0001 (Logística),Logística,Braga,PT
+CL0002,Cliente 0002 (Logística),Logística,Viana do Bolo,ES
+CL0003,Cliente 0003 (Constructora),Constructora,Viana do Bolo,ES
+CL0004,Cliente 0004 (Distribuidor de madera),Distribuidor de madera,Braga,PT
+CL0005,Cliente 0005 (Carpintería),Carpintería,Forcarei,ES
+CL0006,Cliente 0006 (Logística),Logística,Monterroso,ES
+CL0007,Cliente 0007 (Fabricante de muebles),Fabricante de muebles,Maceda,ES
+CL0008,Cliente 0008 (Distribuidor de madera),Distribuidor de madera,Braga,PT
+CL0009,Cliente 0009 (Carpintería),Carpintería,Forcarei,ES
+CL0010,Cliente 0010 (Carpintería),Carpintería,Guitiriz,ES
+CL0011,Cliente 0011 (Distribuidor de madera),Distribuidor de madera,Braga,PT
+CL0012,Cliente 0012 (Carpintería),Carpintería,Mazaricos,ES
+CL0013,Cliente 0013 (Carpintería),Carpintería,Maceda,ES
+CL0014,Cliente 0014 (Carpintería),Carpintería,Santa Comba,ES
+CL0015,Cliente 0015 (Constructora),Constructora,As Pontes,ES
+CL0016,Cliente 0016 (Distribuidor de madera),Distribuidor de madera,Braga,PT
+CL0017,Cliente 0017 (Carpintería),Carpintería,Forcarei,ES
+CL0018,Cliente 0018 (Carpintería),Carpintería,Lalín,ES
+CL0019,Cliente 0019 (Fabricante de muebles),Fabricante de muebles,Bayonne,FR
+CL0020,Cliente 0020 (Logística),Logística,Braga,PT
+CL0021,Cliente 0021 (Distribuidor de madera),Distribuidor de madera,Braga,PT
+CL0022,Cliente 0022 (Carpintería),Carpintería,Viana do Bolo,ES
+CL0023,Cliente 0023 (Distribuidor de madera),Distribuidor de madera,A Fonsagrada,ES
+CL0024,Cliente 0024 (Logística),Logística,Braga,PT
+CL0025,Cliente 0025 (Carpintería),Carpintería,Lalín,ES
+CL0026,Cliente 0026 (Fabricante de muebles),Fabricante de muebles,Bayonne,FR
+CL0027,Cliente 0027 (Constructora),Constructora,Maceda,ES
+CL0028,Cliente 0028 (Constructora),Constructora,Viana do Bolo,ES
+CL0029,Cliente 0029 (Carpintería),Carpintería,Vilalba,ES
+CL0030,Cliente 0030 (Constructora),Constructora,A Estrada,ES
+CL0031,Cliente 0031 (Logística),Logística,A Estrada,ES
+CL0032,Cliente 0032 (Distribuidor de biomasa),Distribuidor de biomasa,A Estrada,ES
+CL0033,Cliente 0033 (Carpintería),Carpintería,Viana do Bolo,ES
+CL0034,Cliente 0034 (Distribuidor de madera),Distribuidor de madera,Santa Comba,ES
+CL0035,Cliente 0035 (Carpintería),Carpintería,Silleda,ES
+CL0036,Cliente 0036 (Distribuidor de madera),Distribuidor de madera,Braga,PT
+CL0037,Cliente 0037 (Carpintería),Carpintería,Silleda,ES
+CL0038,Cliente 0038 (Logística),Logística,As Pontes,ES
+CL0039,Cliente 0039 (Fabricante de muebles),Fabricante de muebles,As Pontes,ES
+CL0040,Cliente 0040 (Logística),Logística,A Estrada,ES
+CL0041,Cliente 0041 (Logística),Logística,O Carballiño,ES
+CL0042,Cliente 0042 (Logística),Logística,Guitiriz,ES
+CL0043,Cliente 0043 (Logística),Logística,Braga,PT
+CL0044,Cliente 0044 (Constructora),Constructora,Guitiriz,ES
+CL0045,Cliente 0045 (Constructora),Constructora,A Fonsagrada,ES
+CL0046,Cliente 0046 (Carpintería),Carpintería,Vilalba,ES
+CL0047,Cliente 0047 (Distribuidor de madera),Distribuidor de madera,Silleda,ES
+CL0048,Cliente 0048 (Carpintería),Carpintería,Forcarei,ES
+CL0049,Cliente 0049 (Carpintería),Carpintería,Mazaricos,ES
+CL0050,Cliente 0050 (Distribuidor de madera),Distribuidor de madera,Ponteareas,ES
+CL0051,Cliente 0051 (Logística),Logística,Braga,PT
+CL0052,Cliente 0052 (Distribuidor de madera),Distribuidor de madera,Braga,PT
+CL0053,Cliente 0053 (Distribuidor de madera),Distribuidor de madera,Braga,PT
+CL0054,Cliente 0054 (Fabricante de muebles),Fabricante de muebles,Santa Comba,ES
+CL0055,Cliente 0055 (Fabricante de muebles),Fabricante de muebles,Vilalba,ES
+CL0056,Cliente 0056 (Logística),Logística,Lalín,ES
+CL0057,Cliente 0057 (Logística),Logística,Vilalba,ES
+CL0058,Cliente 0058 (Logística),Logística,Braga,PT
+CL0059,Cliente 0059 (Carpintería),Carpintería,Ponteareas,ES
+CL0060,Cliente 0060 (Constructora),Constructora,Forcarei,ES
+CL0061,Cliente 0061 (Distribuidor de biomasa),Distribuidor de biomasa,Ponteareas,ES
+CL0062,Cliente 0062 (Constructora),Constructora,Mazaricos,ES
+CL0063,Cliente 0063 (Distribuidor de biomasa),Distribuidor de biomasa,Mazaricos,ES
+CL0064,Cliente 0064 (Logística),Logística,Ortigueira,ES
+CL0065,Cliente 0065 (Distribuidor de madera),Distribuidor de madera,Ortigueira,ES
+CL0066,Cliente 0066 (Logística),Logística,Braga,PT
+CL0067,Cliente 0067 (Distribuidor de madera),Distribuidor de madera,Braga,PT
+CL0068,Cliente 0068 (Carpintería),Carpintería,O Carballiño,ES
+CL0069,Cliente 0069 (Distribuidor de madera),Distribuidor de madera,Braga,PT
+CL0070,Cliente 0070 (Carpintería),Carpintería,Guitiriz,ES
+CL0071,Cliente 0071 (Distribuidor de biomasa),Distribuidor de biomasa,Ortigueira,ES
+CL0072,Cliente 0072 (Carpintería),Carpintería,Maceda,ES
+CL0073,Cliente 0073 (Distribuidor de madera),Distribuidor de madera,O Carballiño,ES
+CL0074,Cliente 0074 (Distribuidor de madera),Distribuidor de madera,Forcarei,ES
+CL0075,Cliente 0075 (Carpintería),Carpintería,Ponteareas,ES
+CL0076,Cliente 0076 (Distribuidor de madera),Distribuidor de madera,Monterroso,ES
+CL0077,Cliente 0077 (Logística),Logística,Ponteareas,ES
+CL0078,Cliente 0078 (Fabricante de muebles),Fabricante de muebles,A Estrada,ES
+CL0079,Cliente 0079 (Constructora),Constructora,A Estrada,ES
+CL0080,Cliente 0080 (Distribuidor de madera),Distribuidor de madera,Braga,PT
+CL0081,Cliente 0081 (Constructora),Constructora,As Pontes,ES
+CL0082,Cliente 0082 (Logística),Logística,Monterroso,ES
+CL0083,Cliente 0083 (Distribuidor de biomasa),Distribuidor de biomasa,O Carballiño,ES
+CL0084,Cliente 0084 (Fabricante de muebles),Fabricante de muebles,Bayonne,FR
+CL0085,Cliente 0085 (Distribuidor de biomasa),Distribuidor de biomasa,As Pontes,ES
+CL0086,Cliente 0086 (Distribuidor de madera),Distribuidor de madera,Braga,PT
+CL0087,Cliente 0087 (Fabricante de muebles),Fabricante de muebles,Bayonne,FR
+CL0088,Cliente 0088 (Distribuidor de madera),Distribuidor de madera,Braga,PT
+CL0089,Cliente 0089 (Distribuidor de madera),Distribuidor de madera,Braga,PT
+CL0090,Cliente 0090 (Carpintería),Carpintería,Guitiriz,ES
