@@ -85,6 +85,9 @@ Y el notebook 03 termina con el KPI de coste de la madera por mes y especie:
 
 ## 5 · Modelo semántico Direct Lake e informe
 
+> **Licencia.** En capacidades menores que F64 (como una F2), crear elementos de Power BI fuera de *My workspace* exige una licencia **Power BI Pro** (o la prueba gratuita de 60 días). El lakehouse, los notebooks y las materialized lake views funcionan con licencia Free.
+
+
 1. Desde el lakehouse, elige *New semantic model*, llámalo **Xistral · Gold** y selecciona las tablas del esquema `gold`: las cuatro `dim_*` y las tres `fact_*`.
 2. Crea las relaciones (muchos a uno):
 
@@ -96,6 +99,10 @@ Y el notebook 03 termina con el KPI de coste de la madera por mes y especie:
 | `fact_ventas[fecha]` | `dim_fecha[fecha]` |
 | `fact_ventas[producto_id]` | `dim_producto[producto_id]` |
 | `fact_ventas[cliente_id]` | `dim_cliente[cliente_id]` |
+
+   Así queda el modelo en estrella:
+
+   ![Modelo semántico Xistral_Gold en estrella](../assets/capturas/05_modelo_estrella.png)
 
 3. Añade las medidas, con una única definición para todo el negocio:
 
