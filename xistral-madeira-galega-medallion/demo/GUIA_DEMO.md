@@ -76,6 +76,9 @@ Y el notebook 03 termina con el KPI de coste de la madera por mes y especie:
 
 1. En el lakehouse, abre la pestaña **Materialized lake views** del menú superior y elige **Manage**.
 2. Verás el **linaje**: bronze → silver → gold, calculado a partir de las propias vistas. Al seleccionar una vista aparecen sus métricas de calidad, como las filas descartadas por cada restricción.
+
+   ![Linaje completo de las materialized lake views en Fabric](../assets/capturas/04_linaje_completo.png)
+
 3. Crea una **programación de refresco** (por ejemplo, diaria). Fabric refresca en orden de dependencias y decide en cada vista si hace un refresco incremental, completo o ninguno.
 
 > No orquestes el refresco desde un notebook: usa la programación del propio lakehouse.
