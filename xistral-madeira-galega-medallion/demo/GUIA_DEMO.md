@@ -32,6 +32,10 @@ Files/
 
 1. En el workspace, elige *Import → Notebook → From this computer* y sube los tres notebooks de `demo/notebooks/`.
 2. En cada notebook, añade `lh_xistral` como **lakehouse predeterminado** (panel *Explorer → Add data items*).
+   El workspace queda así:
+
+   ![Workspace con los tres notebooks y el lakehouse](../assets/capturas/00_workspace.png)
+
 3. Ejecútalos en orden:
 
 | Notebook | Qué hace | Resultado |
@@ -51,6 +55,10 @@ Con la semilla 42 deberías ver aproximadamente estas cifras:
 | `silver.lecturas_secaderos` | 23.225 | 199 lecturas con fallo de sensor descartadas |
 | `gold.fact_ventas` | 9.504 | Sin pedidos anulados |
 | `gold.ciclos_secado` | 50 | Un ciclo por secadero y lote |
+
+Al final del notebook 01 verás el problema que resuelve silver: la especie llega escrita de **21 formas distintas** en bronze.
+
+<img src="../assets/capturas/01_bronze_especies.png" alt="Recuento por especie en bronze.compras_madera_rollo" width="300">
 
 ## 4 · Linaje, calidad y refresco
 
