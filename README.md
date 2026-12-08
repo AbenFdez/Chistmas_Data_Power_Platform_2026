@@ -60,3 +60,18 @@ datos/
 - **Porcentaje de madera certificada** (FSC/PEFC) comprada, por concello y proveedor.
 - **Ventas** por familia, cliente y país, sin contar los pedidos anulados.
 - **Ciclos de secado**: duración y humedad final de la madera por secadero y lote.
+
+## 📚 Aprende más en Microsoft Learn
+
+Para montar la arquitectura medallion con estos datos:
+
+| Tema | Recurso |
+| --- | --- |
+| Medallion | [Arquitectura medallion en Fabric con OneLake](https://learn.microsoft.com/fabric/onelake/onelake-medallion-lakehouse-architecture?wt.mc_id=studentamb_637257) |
+| Medallion | [Módulo: organizar un lakehouse con la arquitectura medallion](https://learn.microsoft.com/training/modules/describe-medallion-architecture?wt.mc_id=studentamb_637257) |
+| Lakehouse | [Ruta: implementar un lakehouse con Microsoft Fabric](https://learn.microsoft.com/training/paths/implement-lakehouse-microsoft-fabric?wt.mc_id=studentamb_637257) |
+| Spark | [Módulo: usar Apache Spark en Microsoft Fabric](https://learn.microsoft.com/training/modules/use-apache-spark-work-files-lakehouse?wt.mc_id=studentamb_637257) |
+| Delta | [Módulo: trabajar con tablas Delta en Fabric](https://learn.microsoft.com/training/modules/work-delta-lake-tables-fabric?wt.mc_id=studentamb_637257) |
+| Fabric | [Ruta: introducción a Microsoft Fabric](https://learn.microsoft.com/training/paths/get-started-fabric?wt.mc_id=studentamb_637257) |
+
+<sub>Enlaces compartidos como Microsoft Learn Student Ambassador.</sub>
