@@ -60,6 +60,18 @@ Al final del notebook 01 verás el problema que resuelve silver: la especie lleg
 
 <img src="../assets/capturas/01_bronze_especies.png" alt="Recuento por especie en bronze.compras_madera_rollo" width="300">
 
+Al final del notebook 02, la comprobación rápida debe devolver exactamente esto:
+
+<img src="../assets/capturas/02_silver_comprobacion.png" alt="5953 filas en bronze, 5830 en silver y 23 en cuarentena" width="600">
+
+Cada vista muestra además las métricas de su refresco: filas procesadas, filas descartadas y violaciones por restricción.
+
+<img src="../assets/capturas/02_silver_metricas.png" alt="Métricas de refresco de la vista silver.ventas" width="320">
+
+Y el notebook 03 termina con el KPI de coste de la madera por mes y especie:
+
+<img src="../assets/capturas/03_gold_kpi_coste.png" alt="gold.kpi_coste_madera_mensual en Fabric" width="700">
+
 ## 4 · Linaje, calidad y refresco
 
 1. En el lakehouse, abre la pestaña **Materialized lake views** del menú superior y elige **Manage**.
